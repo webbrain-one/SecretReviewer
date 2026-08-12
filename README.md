@@ -1,3 +1,5 @@
+
+
 # SecretReviewer 🕵️‍♂️
 
 <p align="center">
@@ -59,7 +61,7 @@ Want to make **SecretReviewer** your own? You can customize roles, paper titles,
 
 ### Customizing Paper Titles
 
-**Script for Paper Titles:** Get creative with paper titles to add humor, relevance, or challenge to the game. This script allows you to generate or modify titles that players will work to publish or reject. This can be customized to your research group by adding Google scholar ids to the script.
+**Script for Paper Titles:** Get creative with paper titles to add humor, relevance, or challenge to the game. This script allows you to generate or modify titles that players will work to publish or reject. This can be customized to your research group by adding Google Scholar profile IDs to a `google_scholar_ids.txt` file.
 
 [Customize Paper Titles Script](scripts/gen_papers.py)
 
